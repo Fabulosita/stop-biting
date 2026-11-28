@@ -14,6 +14,7 @@ const config = {
   measurementId: "G-GK5FZQGNXZ"
 };
 
+// to be removed 
 export const enabled = !config.apiKey.startsWith('YOUR_');
 const app = enabled ? initializeApp(config) : null;
 export const auth = enabled ? getAuth(app) : null;
